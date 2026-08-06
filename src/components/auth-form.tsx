@@ -25,7 +25,7 @@ export function AuthForm({
       </div>
 
       <form
-        className="space-y-4 rounded-3xl bg-white/80 p-6 ring-1 ring-[var(--line)] backdrop-blur"
+        className="space-y-4 rounded-3xl bg-white/80 p-6 shadow-[0_20px_60px_rgba(26,31,74,0.1)] ring-1 ring-white/70 backdrop-blur-md"
         action={(formData) => {
           startTransition(async () => {
             setError(null);

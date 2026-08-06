@@ -165,7 +165,7 @@ export function Panel({
   return (
     <section
       className={cn(
-        "rounded-2xl bg-white/80 p-5 shadow-[0_1px_0_rgba(15,40,50,0.04)] ring-1 ring-[var(--line)] backdrop-blur",
+        "rounded-2xl bg-white/75 p-5 shadow-[0_12px_40px_rgba(26,31,74,0.06)] ring-1 ring-[var(--line)] backdrop-blur-md",
         className,
       )}
     >

@@ -5,14 +5,14 @@ import { Button } from "@/components/ui";
 export default function LandingPage() {
   return (
     <main className="relative flex min-h-screen flex-col overflow-hidden">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,#0f3d44_0%,#1f6f78_42%,#d9ebe4_42%,#f3f6f4_100%)]" />
-        <div className="absolute inset-y-0 left-0 w-full bg-[radial-gradient(circle_at_20%_30%,rgba(255,255,255,0.12),transparent_28%)]" />
-      </div>
+      <div className="pointer-events-none absolute inset-0 mesh-hero" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_50%_40%_at_30%_40%,rgba(255,255,255,0.18),transparent_60%)]" />
 
       <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-between px-6 py-8 lg:px-10">
         <header className="flex items-center justify-between">
-          <p className="font-display text-2xl text-white">{APP_NAME}</p>
+          <p className="font-display text-2xl text-white drop-shadow-sm">
+            {APP_NAME}
+          </p>
           <div className="flex gap-2">
             <Link href="/login">
               <Button variant="secondary">Sign in</Button>
@@ -28,17 +28,17 @@ export default function LandingPage() {
             <h1 className="font-display text-5xl leading-[1.05] tracking-tight sm:text-6xl">
               {APP_NAME}
             </h1>
-            <p className="mt-5 max-w-md text-lg text-teal-50/90">{APP_TAGLINE}</p>
+            <p className="mt-5 max-w-md text-lg text-white/85">{APP_TAGLINE}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/signup">
-                <Button className="bg-white text-[var(--forest)] hover:bg-[var(--cream)]">
+                <Button className="bg-white text-[var(--navy)] hover:bg-[var(--cream)]">
                   Start organising your home
                 </Button>
               </Link>
               <Link href="/login">
                 <Button
                   variant="ghost"
-                  className="text-white ring-1 ring-white/30 hover:bg-white/10 hover:text-white"
+                  className="text-white ring-1 ring-white/35 hover:bg-white/10 hover:text-white"
                 >
                   I already have an account
                 </Button>
@@ -46,7 +46,7 @@ export default function LandingPage() {
             </div>
           </div>
 
-          <div className="rounded-[2rem] bg-white/90 p-6 text-[var(--ink)] shadow-xl ring-1 ring-black/5 backdrop-blur">
+          <div className="rounded-[2rem] bg-white/85 p-6 text-[var(--ink)] shadow-[0_20px_60px_rgba(26,31,74,0.12)] ring-1 ring-white/60 backdrop-blur-md">
             <p className="text-sm uppercase tracking-[0.18em] text-[var(--muted)]">
               What you keep in one place
             </p>
@@ -59,7 +59,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <footer className="text-sm text-white/70">
+        <footer className="text-sm text-[var(--navy)]/70 lg:text-white/70">
           Built for households who want fewer surprises and clearer records.
         </footer>
       </div>

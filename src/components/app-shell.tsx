@@ -45,13 +45,15 @@ export function AppShell({
 
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[260px_1fr]">
-      <aside className="border-b border-[var(--line)] bg-[var(--forest)] text-[var(--cream)] lg:sticky lg:top-0 lg:h-screen lg:border-b-0 lg:border-r lg:border-white/10">
-        <div className="flex h-full flex-col px-4 py-5">
+      <aside className="relative overflow-hidden border-b border-white/10 text-white lg:sticky lg:top-0 lg:h-screen lg:border-b-0 lg:border-r lg:border-white/10">
+        <div className="pointer-events-none absolute inset-0 bg-[var(--navy)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_0%_0%,rgba(107,163,232,0.45),transparent_55%),radial-gradient(ellipse_70%_50%_at_100%_100%,rgba(107,120,196,0.5),transparent_50%)]" />
+        <div className="relative flex h-full flex-col px-4 py-5">
           <div className="px-2">
             <p className="font-display text-2xl leading-none tracking-tight">
               {APP_NAME}
             </p>
-            <p className="mt-2 text-xs text-teal-100/80">
+            <p className="mt-2 text-xs text-white/70">
               {homeName || "Your home, organised"}
             </p>
           </div>
@@ -68,8 +70,8 @@ export function AppShell({
                   className={cn(
                     "flex shrink-0 items-center gap-3 rounded-xl px-3 py-2.5 text-sm transition",
                     active
-                      ? "bg-white/15 text-white"
-                      : "text-teal-50/80 hover:bg-white/10 hover:text-white",
+                      ? "bg-white/18 text-white shadow-sm"
+                      : "text-white/75 hover:bg-white/10 hover:text-white",
                   )}
                 >
                   <Icon className="h-4 w-4" />
@@ -79,12 +81,12 @@ export function AppShell({
             })}
           </nav>
 
-          <div className="mt-4 hidden border-t border-white/10 pt-4 lg:block">
-            <p className="px-2 text-sm text-teal-50/90">{userName || "Account"}</p>
+          <div className="mt-4 hidden border-t border-white/15 pt-4 lg:block">
+            <p className="px-2 text-sm text-white/85">{userName || "Account"}</p>
             <form action={signOut} className="mt-2">
               <button
                 type="submit"
-                className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-teal-50/80 hover:bg-white/10 hover:text-white"
+                className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm text-white/75 hover:bg-white/10 hover:text-white"
               >
                 <LogOut className="h-4 w-4" />
                 Sign out
@@ -95,7 +97,7 @@ export function AppShell({
       </aside>
 
       <main className="relative min-w-0">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(214,236,230,0.55),transparent_40%),radial-gradient(circle_at_bottom_left,rgba(244,232,214,0.45),transparent_35%)]" />
+        <div className="pointer-events-none absolute inset-0 mesh-soft opacity-90" />
         <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
           {children}
         </div>

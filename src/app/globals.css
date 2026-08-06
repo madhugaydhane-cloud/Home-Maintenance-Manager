@@ -1,36 +1,81 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f3f6f4;
-  --foreground: #17323a;
-  --ink: #17323a;
-  --muted: #5d6f74;
-  --line: #d7e0dc;
-  --mist: #e8f0ec;
-  --cream: #f7f3ea;
-  --teal: #1f6f78;
-  --teal-deep: #14545c;
-  --forest: #0f3d44;
+  /* Ice / periwinkle palette */
+  --background: #f4f6fc;
+  --foreground: #1a1f4a;
+  --ink: #1a1f4a;
+  --muted: #6b7399;
+  --line: #d5daf0;
+  --mist: #e8ebf8;
+  --cream: #f7f8ff;
+  --ice: #f4f6fc;
+  --lavender: #c5cae8;
+  --periwinkle: #6b78c4;
+  --sky: #6ba3e8;
+  --sky-bright: #4a90e8;
+  --navy: #1a1f4a;
+
+  /* Aliases used across components */
+  --teal: #6b78c4;
+  --teal-deep: #4f5aa8;
+  --forest: #1a1f4a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-body);
-  --font-display: var(--font-display);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 body {
-  background:
-    linear-gradient(180deg, rgba(243, 246, 244, 0.96), rgba(236, 242, 239, 0.98)),
-    radial-gradient(circle at 20% 0%, rgba(31, 111, 120, 0.08), transparent 35%),
-    var(--background);
+  background-color: var(--ice);
+  background-image:
+    radial-gradient(ellipse 70% 55% at 12% 8%, rgba(197, 202, 232, 0.75), transparent 58%),
+    radial-gradient(ellipse 55% 50% at 92% 12%, rgba(107, 163, 232, 0.28), transparent 52%),
+    radial-gradient(ellipse 60% 55% at 78% 88%, rgba(107, 120, 196, 0.22), transparent 55%),
+    radial-gradient(ellipse 50% 45% at 8% 92%, rgba(232, 235, 248, 0.9), transparent 50%),
+    linear-gradient(180deg, #f7f8ff 0%, #eef1fb 100%);
+  background-attachment: fixed;
   color: var(--foreground);
-  font-family: var(--font-body), system-ui, sans-serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100%;
 }
 
 .font-display {
-  font-family: var(--font-display), Georgia, serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.mesh-soft {
+  background-image:
+    radial-gradient(ellipse 65% 55% at 18% 20%, rgba(197, 202, 232, 0.7), transparent 60%),
+    radial-gradient(ellipse 50% 45% at 85% 25%, rgba(167, 200, 240, 0.35), transparent 55%),
+    radial-gradient(ellipse 55% 50% at 70% 85%, rgba(107, 120, 196, 0.18), transparent 55%),
+    linear-gradient(160deg, #f7f8ff 0%, #eef1fb 100%);
+}
+
+.mesh-vivid {
+  background-image:
+    radial-gradient(ellipse 60% 50% at 88% 12%, rgba(74, 144, 232, 0.55), transparent 55%),
+    radial-gradient(ellipse 55% 50% at 12% 80%, rgba(197, 202, 232, 0.65), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 55% 45%, rgba(255, 255, 255, 0.7), transparent 60%),
+    linear-gradient(145deg, #e8ebf8 0%, #dce8f8 45%, #c5cae8 100%);
+}
+
+.mesh-hero {
+  background-image:
+    radial-gradient(ellipse 70% 60% at 15% 15%, rgba(107, 163, 232, 0.45), transparent 55%),
+    radial-gradient(ellipse 55% 50% at 90% 20%, rgba(74, 144, 232, 0.5), transparent 50%),
+    radial-gradient(ellipse 60% 55% at 75% 90%, rgba(107, 120, 196, 0.55), transparent 55%),
+    radial-gradient(ellipse 50% 45% at 10% 85%, rgba(197, 202, 232, 0.5), transparent 50%),
+    linear-gradient(135deg, #1a1f4a 0%, #3d4a9a 38%, #6b78c4 62%, #e8ebf8 62%, #f4f6fc 100%);
 }
 
 a {
@@ -39,5 +84,5 @@ a {
 }
 
 ::selection {
-  background: rgba(31, 111, 120, 0.2);
+  background: rgba(107, 120, 196, 0.25);
 }

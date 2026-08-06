@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f6f4;
+  --foreground: #17323a;
+  --ink: #17323a;
+  --muted: #5d6f74;
+  --line: #d7e0dc;
+  --mist: #e8f0ec;
+  --cream: #f7f3ea;
+  --teal: #1f6f78;
+  --teal-deep: #14545c;
+  --forest: #0f3d44;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background:
+    linear-gradient(180deg, rgba(243, 246, 244, 0.96), rgba(236, 242, 239, 0.98)),
+    radial-gradient(circle at 20% 0%, rgba(31, 111, 120, 0.08), transparent 35%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(31, 111, 120, 0.2);
+}
